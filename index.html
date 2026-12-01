@@ -4,21 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#285c45" />
-    <title>Übersicht · Taskboard</title>
+    <title>Dashboard · Taskboard</title>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon-C5Pt1ssl.svg" />
-    <script type="module" crossorigin src="./assets/index-BrbVNlfh.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/style-BfW_BQrx.css">
+    <script type="module" crossorigin src="./assets/index-Cy-lUDkT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/style-Bqmey182.css">
   </head>
   <body class="min-h-screen bg-page font-sans text-ink antialiased">
     <a href="#main-content" data-skip-content class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-surface focus:p-4">Zum Inhalt springen</a>
     <div class="min-h-screen w-full lg:grid lg:grid-cols-[240px_minmax(0,1fr)]">
       <aside class="border-b border-line bg-surface p-5 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-b-0 lg:border-r lg:p-6">
-        <a class="flex items-center gap-3 text-xl font-bold tracking-tight" href="#/overview" aria-label="Taskboard – Übersicht">
+        <a class="flex items-center gap-3 text-xl font-bold tracking-tight" href="#/overview" aria-label="Taskboard – Dashboard">
           <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='18'%20fill='%23285c45'/%3e%3crect%20x='15'%20y='15'%20width='34'%20height='34'%20rx='9'%20fill='none'%20stroke='%23cde7d5'%20stroke-width='3'/%3e%3cpath%20d='m23%2032%206%206%2013-14'%20fill='none'%20stroke='%23fff'%20stroke-linecap='round'%20stroke-linejoin='round'%20stroke-width='5'/%3e%3c/svg%3e" alt="" width="36" height="36" />Taskboard<span class="rounded-md bg-brand-50 px-2 py-1 text-[10px] tracking-widest text-brand-700">DEMO</span>
         </a>
         <p class="mb-3 mt-9 hidden text-[10px] font-bold uppercase tracking-[.2em] text-muted lg:block">Workspace</p>
         <nav aria-label="Hauptnavigation" class="mt-5 flex gap-1 overflow-x-auto lg:mt-0 lg:flex-col">
-          <a href="#/overview" data-nav="overview" class="nav-link"><span aria-hidden="true">◫</span> Übersicht</a>
+          <a href="#/overview" data-nav="overview" class="nav-link"><span aria-hidden="true">◫</span> Dashboard</a>
           <a href="#/tasks" data-nav="tasks" class="nav-link"><span aria-hidden="true">☑</span> Aufgaben <span id="nav-task-count" class="ml-auto rounded-md bg-brand-50 px-2 text-xs text-brand-700"></span></a>
           <a href="#/projects" data-nav="projects" class="nav-link"><span aria-hidden="true">▦</span> Projekte</a>
           <a href="#/team" data-nav="team" class="nav-link"><span aria-hidden="true">♧</span> Team</a>
@@ -36,7 +36,7 @@
 
       <div class="min-w-0">
         <header class="flex flex-wrap items-center justify-between gap-3 border-b border-line bg-surface px-5 py-4 sm:px-9">
-          <p class="text-sm text-muted">Workspace <span class="mx-2 text-line">/</span> <span id="breadcrumb" class="font-medium text-ink">Übersicht</span></p>
+          <p class="text-sm text-muted">Workspace <span class="mx-2 text-line">/</span> <span id="breadcrumb" class="font-medium text-ink">Dashboard</span></p>
           <div class="flex items-center gap-3"><span class="hidden text-xs text-muted sm:inline">Alles lokal. Alles zum Testen.</span><button data-open-feedback type="button" class="btn-secondary text-xs">Feedback öffnen</button></div>
         </header>
         <main id="main-content" tabindex="-1" class="w-full px-5 py-8 outline-none sm:px-9 sm:py-10">
@@ -45,7 +45,7 @@
             <a href="#/tasks" id="page-action" data-reset-tasks class="btn-primary">Aufgaben ansehen ↗</a>
           </div>
 
-          <section data-page="overview" aria-label="Übersicht">
+          <section data-page="overview" aria-label="Dashboard">
             <div class="grid gap-4 sm:grid-cols-3">
               <article class="card"><p class="text-sm text-muted">Offene Aufgaben</p><p data-open-count class="mt-3 text-4xl font-semibold tracking-tight">0</p><p class="mt-3 text-xs text-muted">Schritt für Schritt zum Ziel</p></article>
               <article class="card"><p class="text-sm text-muted">Aktive Projekte</p><p data-project-count class="mt-3 text-4xl font-semibold tracking-tight">0</p><p class="mt-3 text-xs text-muted">Platz für deine nächste Idee</p></article>
@@ -97,7 +97,8 @@
           <section data-page="settings" aria-label="Einstellungen" hidden>
             <div class="grid items-start gap-6 xl:grid-cols-2">
               <article class="card"><h2 class="section-title">Dein Profil</h2><p class="mb-6 mt-2 text-sm leading-6 text-muted">Nur für diese Demo-Sitzung. Kein Konto, kein Backend.</p><form id="profile-form" class="space-y-4"><div><label for="profile-name" class="field-label">Anzeigename</label><input id="profile-name" name="displayName" class="field" value="Jamie Demo" required maxlength="60" autocomplete="off" /></div><div><label for="profile-role" class="field-label">Deine Rolle</label><select id="profile-role" class="field"><option>Produktdesign</option><option>Entwicklung</option><option>Projektmanagement</option></select></div><div><label for="profile-bio" class="field-label">Über dich</label><textarea id="profile-bio" class="field min-h-24" maxlength="300" placeholder="Woran arbeitest du gerade?"></textarea></div><button class="btn-primary" type="submit">Profil speichern</button><p id="profile-status" role="status" class="min-h-5 text-sm text-brand-700"></p></form><hr class="my-6 border-line" /><label for="demo-theme" class="field-label">Darstellung der Demo</label><select id="demo-theme" class="field"><option value="light">Hell</option><option value="dark">Dunkel</option></select><p class="mt-3 text-xs leading-5 text-muted">Echte CSS-Variablen und Tailwind-Utilities – auch zum Testen des Theme-Editors.</p></article>
-              <article class="card"><p class="eyebrow">FEEDBACK-WIDGET</p><h2 class="section-title mt-2">Dein Testlabor</h2><p class="mb-6 mt-3 text-sm leading-6 text-muted">Passe das Widget an. Die Einstellungen wirken auf allen Demo-Seiten.</p><div class="space-y-5"><div><label for="widget-language" class="field-label">Widget-Sprache</label><select id="widget-language" class="field"><option value="auto">Automatisch (Browser)</option><option value="de">Deutsch</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option></select></div><div><label for="widget-position" class="field-label">Button-Position</label><select id="widget-position" class="field"><option value="bottom-right">Unten rechts</option><option value="bottom-left">Unten links</option><option value="top-right">Oben rechts</option><option value="top-left">Oben links</option></select></div><div><label for="widget-accent" class="field-label">Akzentfarbe</label><input id="widget-accent" type="color" value="#d95d54" class="h-11 w-full cursor-pointer rounded-xl border border-line bg-surface p-1" /></div><button id="demo-open" data-open-feedback type="button" class="btn-primary w-full">Feedback öffnen</button></div><p class="mt-5 text-xs leading-5 text-muted">Seite, Filter und Aufgabenanzahl erscheinen als Test-Kontext im Report. Profiltexte werden nicht als Metadaten weitergegeben. Das Widget versendet nichts automatisch.</p></article>
+              <article class="card"><p class="eyebrow">FEEDBACK-WIDGET</p><h2 class="section-title mt-2">Dein Testlabor</h2><p class="mb-6 mt-3 text-sm leading-6 text-muted">Passe das Widget an. Die Einstellungen wirken auf allen Demo-Seiten.</p><div class="space-y-5"><div><label for="widget-language" class="field-label">Widget-Sprache</label><select id="widget-language" class="field"><option value="auto">Automatisch (Browser)</option><option value="de">Deutsch</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option></select></div><div><label for="widget-position" class="field-label">Button-Position</label><select id="widget-position" class="field"><option value="bottom-right">Unten rechts</option><option value="bottom-left">Unten links</option><option value="top-right">Oben rechts</option><option value="top-left">Oben links</option></select></div><div><label for="widget-accent" class="field-label">Akzentfarbe</label><input id="widget-accent" type="color" value="#d95d54" class="h-11 w-full cursor-pointer rounded-xl border border-line bg-surface p-1" /></div>
+<div class="rounded-xl border border-line p-4"><p class="m-0 text-sm font-semibold text-ink">Coding-Modus (OpenCode)</p><p class="mb-3 mt-1 text-xs leading-5 text-muted">Chat mit dem konfigurierten OpenCode-Server. Server-URL, Passwort und Projektordner kommen aus <code>.env.local</code> (siehe <code>.env.example</code>) – sie erscheinen nie im Browser. Ausgeschaltet zeigt das Widget keine Coding-Oberflächen.</p><label class="flex items-center gap-2 text-sm"><input id="widget-coding" type="checkbox" class="size-4" />Dev-Modus aktivieren (Coding-Chat und Bauen)</label></div><button id="demo-open" data-open-feedback type="button" class="btn-primary w-full">Feedback öffnen</button></div><p class="mt-5 text-xs leading-5 text-muted">Seite, Filter und Aufgabenanzahl erscheinen als Test-Kontext im Report. Profiltexte werden nicht als Metadaten weitergegeben. Das Widget versendet nichts automatisch.</p></article>
             </div>
           </section>
           <footer class="mt-10 flex flex-wrap justify-between gap-2 border-t border-line pt-5 text-xs text-muted"><span>Taskboard · Ein Spielplatz für dein Feedback</span><span>Tailwind CSS · 5 Seiten · Keine externen Dienste</span></footer>
